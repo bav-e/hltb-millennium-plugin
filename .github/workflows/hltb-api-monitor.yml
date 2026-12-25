@@ -1,10 +1,9 @@
+
 name: HLTB API Monitor
 
 # Exercise the plugin's discovery, authentication, search, and retry logic.
 # Keep request construction in the backend so optional API fields cannot drift.
 on:
-  schedule:
-    - cron: '0 */6 * * *'  # Every 6 hours
   workflow_dispatch:
 
 jobs:
